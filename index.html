@@ -142,7 +142,7 @@ function updateTutorialHint(){
   else if(player.x<1500)text.textContent='靠近金幣就能自動收集，沿著平台繼續前進。';
   else text.textContent='做得好！繼續向右走，抵達終點旗幟完成教學。';
 }
-function startLevel(n){level=n;makeLevel(n);resetPlayer();player.w=30;player.h=40;bigTimer=0;guardTimer=0;over=false;won=false;bossHits=0;bossAttack=0;started=true;updateUI();updateTutorialHint();if(n>0)openShop();else $('message').textContent='教學：移動、跳躍、收集金幣，抵達終點！'}
+function startLevel(n){level=n;lives=3;makeLevel(n);resetPlayer();player.w=30;player.h=40;bigTimer=0;guardTimer=0;over=false;won=false;bossHits=0;bossAttack=0;started=true;updateUI();updateTutorialHint();if(n>0)openShop();else $('message').textContent='教學：移動、跳躍、收集金幣，抵達終點！'}
 function startGame(selected){mode=selected;$('modeScreen').style.display='none';$('tutorialScreen').style.display='flex';$('tutorialText').innerHTML=selected==='desktop'?'電腦版操作：← → 或 A、D 移動；空白鍵／↑ 跳躍；滑鼠左鍵攻擊。':'手機版操作：右側搖桿移動；跳躍按鈕跳躍；攻擊按鈕揮刀，射箭按鈕射箭。';}
 
 function drawTheme(){
